@@ -1,0 +1,10 @@
+# supplier: Hamburg Praezision GmbH
+# currency: EUR
+# incoterm: DDP Alexandria
+# payment terms: net 60
+# warranty months: 24
+# freight: 0
+# lead time days: 21
+Item Code,Description,UOM,Unit Price,MOQ
+CLAMP-32-50,Stainless hose clamp 32-50 mm A2-70,per 100 pcs,7.95,5000
+BOLT-M8X40,Hex bolt M8x40 A2-70 DIN 933,per 100 pcs,3.85,5000
